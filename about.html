@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>About | ArqStudio & Design</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style/styles.css">
+</head>
+
+<body>
+    <!-- ===============================
+         NAVBAR
+    ================================== -->
+
+    <header class="navbar">
+        <div class="brand">
+            <img src="images/logoArchDesigB.png" alt="ArqStudio Logo">
+        </div>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu"
+            aria-controls="overlayMenu" aria-expanded="false">
+            <span class="menu-icon">
+                <span></span>
+            </span>
+        </button>
+    </header>
+
+    <!-- Overlay Menu -->
+    <div class="menu-overlay" id="overlayMenu" aria-hidden="true">
+        <aside class="menu-panel" role="dialog" aria-modal="true">
+            <button class="menu-close" id="menuClose">
+                <span>x</span>
+            </button>
+
+            <nav class="menu-nav">
+                <a class="menu-link" href="index.html">Home</a>
+                <a class="menu-link active" href="about.html">About</a>
+                <a class="menu-link" href="projects.html">Portfolio</a>
+                <a class="menu-link" href="services.html">Services</a>
+                <a class="menu-link" href="contact.html">Contact</a>
+            </nav>
+        </aside>
+    </div>
+
+    <!-- ===============================
+         ABOUT structure
+    ================================== -->
+
+    <section class="about-layout">
+
+        <!-- LEFT VISUAL SIDE -->
+        <div class="about-left">
+
+            <!-- Large Featured Image -->
+            <div class="about-feature">
+                <img src="images/steve&Monica.jpg" alt="ArqStudio project">
+            </div>
+
+            <!-- Dark Info Block -->
+            <div class="about-info">
+                7723 S 700 E Midvale, Utah<br>
+                FOUNDED BY<br>
+                MONICA THORLAKSON · ARCHITECT<br>
+                STEPHEN THORLAKSON · CONTRACTOR
+            </div>
+
+            <!-- Orange Accent Block -->
+            <div class="about-accent">
+                <h2>ArqStudio</h2>
+                <p>Timeless Spaces Purposeful Design</p>
+            </div>
+
+        </div>
+
+
+        <!-- RIGHT TYPOGRAPHY SIDE -->
+        <div class="about-right">
+
+            <h1>About</h1>
+            <h1 class="accent-text">ArqStudio & Design</h1>
+            
+            <div class="about-description">
+                <p>
+                    ArqStudio & Design was established in Salt Lake City, Utah
+                    through the collaboration of architectural vision and
+                    construction expertise.
+                </p>
+
+                <p>
+                    Monica Thorlakson, Architect, and Stephen Thorlakson,
+                    Contractor, formed the studio with a shared commitment
+                    to precision, structural integrity, and refined design.
+                </p>
+
+                <p>
+                    Our work bridges concept and construction —
+                    ensuring each project is both visionary and buildable,
+                    expressive and enduring.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+      <!-- ===============================
+     FOOTER
+================================== -->
+
+  <footer class="footer">
+
+    <div class="footer-wrapper">
+
+      <!-- LEFT SIDE -->
+      <div class="footer-left">
+
+        <div class="footer-item">
+          <div class="footer-icon">
+            <i class="fas fa-map-marker-alt"></i>
+          </div>
+          <div>
+            <p class="footer-small">21 Revolution Street</p>
+            <p class="footer-strong">Salt Lake City, UT</p>
+          </div>
+        </div>
+
+        <div class="footer-item">
+          <div class="footer-icon">
+            <i class="fas fa-phone"></i>
+          </div>
+          <div>
+            <p class="footer-strong">+1 801 3123456</p>
+          </div>
+        </div>
+
+        <div class="footer-item">
+          <div class="footer-icon">
+            <i class="fas fa-envelope"></i>
+          </div>
+          <div>
+            <p class="footer-email">support@arqstudio.com</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- RIGHT SIDE -->
+      <div class="footer-right">
+
+        <h3>About the company</h3>
+
+        <p>
+          ArqStudio & Design creates refined architectural spaces
+          grounded in structure, precision, and purposeful design.
+        </p>
+
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

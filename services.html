@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ArchStudio & Design</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style/styles.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="brand">
+            <img src="images/logoArchDesigB.png" alt="ArchStudio Logo">
+        </div>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-controls="overlayMenu" aria-expanded="false">
+            <span class="menu-icon" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+            </span>
+        </button>
+    </header>
+
+    <!-- Overlay Menu -->
+    <div class="menu-overlay" id="overlayMenu" aria-hidden="true">
+        <aside class="menu-panel" role="dialog" aria-modal="true" aria-label="site-menu">
+            <button class="menu-close" id="menuClose" aria-label="close-menu"><span aria-hidden="true">x</span></button>
+            <nav class="menu-nav">
+                <a class="menu-link" href="index.html">Home</a>
+                <a class="menu-link" href="about.html">About</a>
+                <a class="menu-link" href="projects.html">Projects</a>
+                <a class="menu-link active" href="services.html">Services</a>
+                <a class="menu-link" href="contact.html">Contact</a>
+            </nav>
+        </aside>
+    </div>
+
+    <!-- ===============================
+        SERVICES SECTION
+    ================================== -->
+
+    <section class="services-section">
+        <div class="services-container">
+            <div class="services-grid">
+                <!-- 1 -->
+                <div class="service-card">
+                    <img src="images/ResidentialArchitecture.jpg" alt="Residential Architecture">
+                    <h3>Residential Architecture</h3>
+                    <p>Thoughtfully designed spaces for modern living.</p>
+                </div>
+                <!-- 2 -->
+                <div class="service-card">
+                    <img src="images/interior2.jpg" alt="Interior Design">
+                    <h3>Interior Design</h3>
+                    <p>Elevating everyday spaces with sophisticated style.</p>
+                </div>
+                <!-- 3 -->
+                <div class="service-card">
+                    <img src="images/businessBuilding.jpg" alt="Commercial Design">
+                    <h3>Commercial Design</h3>
+                    <p>Innovative solutions for dynamic working environments.</p>
+                </div>
+                <!-- 4 -->
+                <div class="service-card">
+                    <img src="images/additionHome1.jpg" alt="Additions">
+                    <h3>Additions</h3>
+                    <p>Expanding homes with creativity and precision.</p>
+                </div>
+                <!-- 5 -->
+                <div class="service-card">
+                    <img src="images/HouseRenovate3.jpg" alt="Rebuilds">
+                    <h3>Rebuilds</h3>
+                    <p>Transforming spaces with expert redesign.</p>
+                </div>
+            </div>
+            <div class="services-bottom-text">
+                <h2>Explore Our Comprehensive Design Services</h2>
+            </div>
+        </div>
+    </section>
+    <!-- ===============================
+        FOOTER
+    ================================== -->
+
+    <footer class="footer">
+
+        <div class="footer-wrapper">
+
+            <!-- LEFT SIDE -->
+            <div class="footer-left">
+
+                <div class="footer-item">
+                    <div class="footer-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div>
+                        <p class="footer-small">21 Revolution Street</p>
+                        <p class="footer-strong">Salt Lake City, UT</p>
+                    </div>
+                </div>
+
+                <div class="footer-item">
+                    <div class="footer-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div>
+                        <p class="footer-strong">+1 801 3123456</p>
+                    </div>
+                </div>
+
+                <div class="footer-item">
+                    <div class="footer-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div>
+                        <p class="footer-email">support@arqstudio.com</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- RIGHT SIDE -->
+            <div class="footer-right">
+
+                <h3>About the company</h3>
+
+                <p>
+                    ArqStudio & Design creates refined architectural spaces
+                    grounded in structure, precision, and purposeful design.
+                </p>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

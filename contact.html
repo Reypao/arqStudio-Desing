@@ -1,126 +1,181 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta description="buid">
-  <meta author="Effrey Guzman">
-  <meta keywords="ArqStudio,ArchStudio,studio arquitectura, studio architecture">
+  <head>
 
-  <title>ArchStudio & Design</title>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-  <link rel="stylesheet" href="style/styles.css">
-  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
-</head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Architecture and design services by ArqStudio">
+    <meta name="author" content="Effrey Guzman">
+    <meta name="keywords" content="ArqStudio, architecture studio, architecture design, Salt Lake City architecture">
+    <title>ArqStudio & Design | Contact</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style/styles.css">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    
+  </head>
 
-<body>
+  <body>
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="brand">
+        <img src="images/logoArchDesigB.png" alt="ArchStudio Logo">
+      </div>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-controls="overlayMenu" aria-expanded="false">
+        <span class="menu-icon" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+    </header>
+    <!-- OVERLAY MENU -->
+    <div class="menu-overlay" id="overlayMenu" aria-hidden="true">
+      <aside class="menu-panel" role="dialog" aria-modal="true" aria-label="site-menu">
+        <button class="menu-close" id="menuClose" aria-label="close-menu">
+          <span aria-hidden="true">x</span>
+        </button>
+        <nav class="menu-nav">
 
-  <header class="navbar">
-    <div class="brand">
-      <img src="images/logoArchDesigB.png" alt="ArchStudio Logo">
+          <a class="menu-link" href="index.html">Home</a>
+          <a class="menu-link" href="about.html">About</a>
+          <a class="menu-link" href="projects.html">Projects</a>
+          <a class="menu-link" href="services.html">Services</a>
+          <a class="menu-link active" href="contact.html">Contact</a>
+        </nav>
+      </aside>
     </div>
 
-    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-controls="overlayMenu" aria-expanded="false">
-      <span class="menu-icon" aria-hidden="true">
-        <span></span>
-        <span></span>
-        <span></span>
-      </span>
-    </button>
-  </header>
-
-  <!-- Overlay Menu -->
-  <div class="menu-overlay" id="overlayMenu" aria-hidden="true">
-    <aside class="menu-panel" role="dialog" aria-modal="true" aria-label="site-menu">
-      <button class="menu-close" id="menuClose" aria-label="close-menu"><span aria-hidden="true">x</span></button>
-      <nav class="menu-nav">
-        <a class="menu-link " href="index.html">Home</a>
-        <a class="menu-link" href="about.html">About</a>
-        <a class="menu-link" href="projects.html">Projects</a>
-        <a class="menu-link" href="services.html">Services</a>
-        <a class="menu-link active" href="contact.html">Contact</a>
-      </nav>
-    </aside>
-  </div>
-
-  <section class="hero">
-
-
-
-
-  </section>
-
-  <!-- ===============================
-     FOOTER
-================================== -->
-
-  <footer class="footer">
-
-    <div class="footer-wrapper">
-
-      <!-- LEFT SIDE -->
-      <div class="footer-left">
-
-        <div class="footer-item">
-          <div class="footer-icon">
-            <i class="fas fa-map-marker-alt"></i>
+    <!-- CONTACT SECTION -->
+    <section class="contact-section">
+      <div class="contact-content">
+        <h1 class="contact-title">
+          LET’S REFINE <em>YOUR</em> LIVING SPACE
+        </h1>
+        <div class="contact-grid">
+          <div class="contact-text">
+            <p>
+              Ready to start a project?<br>
+              Feel free to contact me<br>
+              for more information.
+            </p>
           </div>
-          <div>
-            <p class="footer-small">21 Revolution Street</p>
-            <p class="footer-strong">Salt Lake City, UT</p>
-          </div>
+          <form class="contact-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label>First Name (required)</label>
+                <input type="text" required>
+              </div>
+              <div class="form-group">
+                <label>Last Name (required)</label>
+                <input type="text" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Email (required)</label>
+              <input type="email" required>
+            </div>
+            <div class="form-group">
+              <label>I'm Interested In (required)</label>
+              <select required>
+                <option>Select an option</option>
+                <option>Residential Architecture</option>
+                <option>Interior Design</option>
+                <option>Commercial Design</option>
+                <option>Additions</option>
+                <option>Rebuilds</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Your project budget</label>
+              <div class="budget-options">
+
+                <button type="button" class="budget-btn">&lt; $5,000</button>
+                <button type="button" class="budget-btn">$5–15,000</button>
+                <button type="button" class="budget-btn">$15,000–30,000</button>
+                <button type="button" class="budget-btn">&gt; $50,000+</button>
+
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Message</label>
+              <textarea rows="4"></textarea>
+            </div>
+            <button class="submit-btn">SUBMIT</button>
+          </form>
         </div>
-
-        <div class="footer-item">
-          <div class="footer-icon">
-            <i class="fas fa-phone"></i>
-          </div>
-          <div>
-            <p class="footer-strong">+1 801 3123456</p>
-          </div>
-        </div>
-
-        <div class="footer-item">
-          <div class="footer-icon">
-            <i class="fas fa-envelope"></i>
-          </div>
-          <div>
-            <p class="footer-email">support@arqstudio.com</p>
-          </div>
-        </div>
-
       </div>
+    </section>
 
-      <!-- RIGHT SIDE -->
-      <div class="footer-right">
-
-        <h3>About the company</h3>
-
-        <p>
-          ArqStudio & Design creates refined architectural spaces
-          grounded in structure, precision, and purposeful design.
-        </p>
-
-        <div class="footer-social">
-          <a href="#"><i class="fab fa-facebook-f"></i></a>
-          <a href="#"><i class="fab fa-twitter"></i></a>
-          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-wrapper">
+        <div class="footer-left">
+          <div class="footer-item">
+            <div class="footer-icon">
+              <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <div>
+              <p class="footer-small">21 Revolution Street</p>
+              <p class="footer-strong">Salt Lake City, UT</p>
+            </div>
+          </div>
+          <div class="footer-item">
+            <div class="footer-icon">
+              <i class="fas fa-phone"></i>
+            </div>
+            <div>
+              <p class="footer-strong">+1 801 3123456</p>
+            </div>
+          </div>
+          <div class="footer-item">
+            <div class="footer-icon">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <div>
+              <p class="footer-email">support@arqstudio.com</p>
+            </div>
+          </div>
         </div>
+        <div class="footer-right">
+          <h3>About the company</h3>
+          <p>
+            ArqStudio & Design creates refined architectural spaces grounded in
+            structure, precision, and purposeful design.
+          </p>
+          <div class="footer-social">
 
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+          </div>
+        </div>
       </div>
+    </footer>
 
-    </div>
+    <script src="js/script.js"></script>
 
-  </footer>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
 
-  <script src="js/script.js"></script>
-  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-  <script>
-    AOS.init();
-  </script>
+    <script>
+      AOS.init();
 
-</body>
+
+      const budgetButtons = document.querySelectorAll(".budget-btn");
+
+      budgetButtons.forEach(btn => {
+        btn.addEventListener("click", () => {
+
+          budgetButtons.forEach(b => b.classList.remove("active"));
+          btn.classList.add("active");
+
+        });
+      });
+
+    </script>
+
+  </body>
 
 </html>

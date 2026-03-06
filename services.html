@@ -46,9 +46,10 @@
 
     <section class="services-section">
         <div class="services-container">
+            <h1 class="service-title d-flex justify-content-end">Services</h1>
             <div class="services-grid">
                 <!-- 1 -->
-                <div class="service-card">
+                <div class="service-card" data-gallery="images/interior1.jpg, images/interior2.jpg, images/businessBuilding.jpg">
                     <img src="images/ResidentialArchitecture.jpg" alt="Residential Architecture">
                     <h3>Residential Architecture</h3>
                     <p>Thoughtfully designed spaces for modern living.</p>
@@ -141,6 +142,28 @@
             </div>
         </div>
     </footer>
+
+    <!-- ===============================
+     GALLERY OVERLAY
+================================== -->
+<div class="gallery-overlay" id="galleryOverlay" aria-hidden="true">
+  <button class="gallery-close" id="galleryClose" aria-label="Close gallery">
+    <i class="fa-solid fa-xmark"></i>
+  </button>
+
+  <button class="gallery-nav prev" id="galleryPrev" aria-label="Previous image">
+    <i class="fa-solid fa-chevron-left"></i>
+  </button>
+
+  <figure class="gallery-figure">
+    <img id="galleryImage" src="" alt="Gallery image">
+  </figure>
+
+  <button class="gallery-nav next" id="galleryNext" aria-label="Next image">
+    <i class="fa-solid fa-chevron-right"></i>
+  </button>
+</div>
+
     <script src="js/script.js"></script>
 </body>
 

@@ -11,6 +11,7 @@
     <title>ArqStudio & Design | Contact</title>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600&display=swap">
     <link rel="stylesheet" href="style/styles.css">
     <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
     
@@ -51,12 +52,13 @@
     <section class="contact-section">
       <div class="contact-content">
         <h1 class="contact-title">
-          LET’S REFINE <em>YOUR</em> LIVING SPACE
+          LET’S REFINE <span class="handwriting">YOUR</span> LIVING SPACE
         </h1>
         <div class="contact-grid">
           <div class="contact-text">
             <p>
               Ready to start a project?<br>
+              <br>
               Feel free to contact me<br>
               for more information.
             </p>
@@ -64,20 +66,20 @@
           <form class="contact-form">
             <div class="form-row">
               <div class="form-group">
-                <label>First Name (required)</label>
+                <label>First Name</label>
                 <input type="text" required>
               </div>
               <div class="form-group">
-                <label>Last Name (required)</label>
+                <label>Last Name</label>
                 <input type="text" required>
               </div>
             </div>
             <div class="form-group">
-              <label>Email (required)</label>
+              <label>Email </label>
               <input type="email" required>
             </div>
             <div class="form-group">
-              <label>I'm Interested In (required)</label>
+              <label>I'm Interested In </label>
               <select required>
                 <option>Select an option</option>
                 <option>Residential Architecture</option>
@@ -161,19 +163,13 @@
 
     <script>
       AOS.init();
-
-
       const budgetButtons = document.querySelectorAll(".budget-btn");
-
       budgetButtons.forEach(btn => {
         btn.addEventListener("click", () => {
-
           budgetButtons.forEach(b => b.classList.remove("active"));
           btn.classList.add("active");
-
         });
       });
-
     </script>
 
   </body>

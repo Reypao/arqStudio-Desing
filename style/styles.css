@@ -666,9 +666,9 @@ body.no-scroll {
   color: #7a7a07;
 
   text-shadow:
-    0 2px 4px rgba(0,0,0,0.4),
-    0 8px 20px rgba(0,0,0,0.25),
-    0 15px 40px rgba(0,0,0,0.2);
+    0 2px 4px rgba(0, 0, 0, 0.4),
+    0 8px 20px rgba(0, 0, 0, 0.25),
+    0 15px 40px rgba(0, 0, 0, 0.2);
 }
 
 .services-grid {
@@ -825,33 +825,81 @@ body.no-scroll {
   color: #fff;
 }
 
-.gallery-nav.prev { left: 24px; }
-.gallery-nav.next { right: 24px; }
+.gallery-nav.prev {
+  left: 24px;
+}
+
+.gallery-nav.next {
+  right: 24px;
+}
 
 @media (max-width: 600px) {
-  .gallery-nav.prev { left: 10px; }
-  .gallery-nav.next { right: 10px; }
-  .gallery-close { top: 14px; right: 14px; }
+  .gallery-nav.prev {
+    left: 10px;
+  }
+
+  .gallery-nav.next {
+    right: 10px;
+  }
+
+  .gallery-close {
+    top: 14px;
+    right: 14px;
+  }
 }
 
 /* =========================
-   CONTACT page
+   CONTACT PAGE
 ========================= */
 
 .contact-section{
-    background:#8a9483;
-    padding:80px 40px 100px;
-    color:white;
+    position:relative;
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:flex-start;
+    overflow:hidden;
+    padding-left:8vw;
     font-family:'Playfair Display', serif;
+    color:rgb(58, 5, 5);
 }
 
-.contact-container{
-    max-width:1200px;
-    margin:auto;
+/* Background Image */
+
+.contact-section::before{
+    content:"";
+    position:absolute;
+    inset:0;
+
+    background:url("../images/houseBlueprint1.jpg") center/cover no-repeat;
+
+    animation: blueprintZoom 20s ease-in-out infinite alternate;
+
+    z-index:0;
 }
+
+/* Olive overlay */
+
+.contact-section::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(138,148,131,0.35);
+    z-index:1;
+}
+
+/* Content container */
+
+.contact-content{
+    position:relative;
+    z-index:2;
+    max-width:1200px;
+    width:100%;
+}
+
+/* Title */
 
 .contact-title{
-    text-align:left;
     font-size:70px;
     font-weight:400;
     letter-spacing:2px;
@@ -862,22 +910,15 @@ body.no-scroll {
     font-style:italic;
 }
 
-.contact-image img{
-    width:100%;
-    max-width:900px;
-    display:block;
-    margin:0 auto 60px auto;
-}
-
-/* GRID */
+/* Layout Grid */
 
 .contact-grid{
     display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:70px;
+    grid-template-columns:0.8fr 1.2fr;
+    gap:30px;
 }
 
-/* LEFT TEXT */
+/* Left Text */
 
 .contact-text p{
     font-size:48px;
@@ -885,84 +926,102 @@ body.no-scroll {
     max-width:320px;
 }
 
-/* FORM */
+/* =========================
+   FORM PANEL
+========================= */
 
 .contact-form{
-    font-family: Arial, sans-serif;
-    background: rgba(80, 93, 71, 0.3);
-    backdrop-filter: blur(6px);
-    -webkit-backdrop-filter: blur(6px);
-    padding: 40px;
-    border-radius: 6px;
-    border: 1px solid rgba(255,255,255,0.25);
-    max-width: 600px;
+    font-family:Arial, sans-serif;
+
+    background:rgba(71,102,50,0.35);
+    backdrop-filter:blur(6px);
+    -webkit-backdrop-filter:blur(6px);
+
+    padding:80px 80px;
+    border-radius:6px;
+
+    border:1px solid rgba(255,255,255,0.25);
+
+    max-width:720px;
+    width:100%;
+
+    transition:transform .35s ease, box-shadow .35s ease;
 }
 
-.contact-section{
-position:relative;
-min-height:100vh;
-display:flex;
-align-items:center;
-justify-content:flex-start;
-overflow:hidden;
-padding: left 8vw; 
+.handwriting{
+  font-family: 'Caveat', cursive;
+  font-size: 1.2em;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: rgb(160, 92, 14);
 }
 
-.contact-section::before{
-content:"";
-position:absolute;
-inset:0;
-
-background:url("../images/houseBlueprint1.jpg") center/cover no-repeat;
-z-index:0;
+label::after {
+  content: "*";
+  color: #532408;
+  margin-left: 4px;
 }
 
-.contact-section::after{
-content:"";
-position:absolute;
-inset:0;
-background:rgba(138,148,131,0.35);
-z-index:1;
+/* Hover lift effect */
+
+.contact-form:hover{
+    transform:translateY(-4px);
+    box-shadow:0 25px 50px rgba(0,0,0,0.15);
 }
 
-.contact-content{
-position:relative;
-z-index:2;
-max-width:1300px;
-width:100%;
-padding:80px 40px;
-color:rgb(126, 42, 6);
-}
+/* Form rows */
 
 .form-row{
     display:flex;
     gap:30px;
 }
 
+/* Form group */
+
 .form-group{
     margin-bottom:28px;
     width:100%;
 }
 
+/* Labels */
+
 .form-group label{
     font-size:25px;
+    margin-bottom:8px;
     display:block;
-    margin-bottom:6px;
 }
+
+/* Inputs */
 
 .form-group input,
 .form-group select,
 .form-group textarea{
     width:100%;
     border:none;
-    border-bottom:1px solid white;
+    border-bottom:1px solid rgba(255,255,255,0.7);
     background:transparent;
-    color:rgb(126, 42, 6);
-    padding:8px 0;
+
+    color:rgb(126,42,6);
+
+    padding:12px 0;
+    font-size:17px;
+
     outline:none;
+
+    transition:border-color .3s ease;
 }
 
-/* BUDGET BUTTONS */
+/* Input focus animation */
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus{
+    border-bottom:2px solid rgb(68, 23, 4);
+}
+
+/* =========================
+   BUDGET BUTTONS
+========================= */
 
 .budget-options{
     display:flex;
@@ -971,53 +1030,81 @@ color:rgb(126, 42, 6);
 }
 
 .budget-btn{
-    border:1px solid rgb(126, 42, 6);
+    border:1px solid rgb(126,42,6);
     background:transparent;
-    padding:6px 14px;
+
+    padding:8px 18px;
+
     border-radius:20px;
-    color:rgb(126, 42, 6);
+
+    color:rgb(126,42,6);
     cursor:pointer;
-    font-size:12px;
-    transition:0.3s;
+
+    font-size:15px;
+
+    transition:.3s;
 }
 
-.budget-btn:hover{
-    background:white;
-    color:#6e7669;
-}
-
+.budget-btn:hover,
 .budget-btn.active{
     background:white;
     color:#6e7669;
 }
 
-/* SUBMIT */
+/* =========================
+   SUBMIT BUTTON
+========================= */
 
 .submit-btn{
-    margin-top:20px;
-    background:none;
+    margin-top:40px;
+
+    background:rgb(126,42,6);
     border:none;
-    border-bottom:2px solid rgb(126, 42, 6);
-    color:rgb(126, 42, 6);
-    letter-spacing:2px;
-    padding-bottom:4px;
+
+    color:white;
+
+    letter-spacing:3px;
+
+    padding:16px 38px;
+
+    font-size:25px;
+
     cursor:pointer;
+
+    transition:all .25s ease;
 }
 
-/* RESPONSIVE */
+.submit-btn:hover{
+    background:#9b4a1c;
+    transform:translateY(-2px);
+    box-shadow:0 8px 18px rgba(0,0,0,0.25);
+}
+
+/* =========================
+   BACKGROUND ANIMATION
+========================= */
+
+@keyframes blueprintZoom{
+    from{ transform:scale(1); }
+    to{ transform:scale(1.05); }
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
 
 @media(max-width:900px){
 
 .contact-grid{
-grid-template-columns:1fr;
+    grid-template-columns:1fr;
 }
 
 .contact-text p{
-font-size:32px;
+    font-size:32px;
 }
 
 .contact-title{
-font-size:40px;
+    font-size:40px;
 }
 
 }
